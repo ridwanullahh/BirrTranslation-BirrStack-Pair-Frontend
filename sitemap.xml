@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BirrTranslation - Classical Texts, Every Language</title>
+    <meta name="description" content="BirrTranslation - the live parallel multi-language translations studio of the BirrStack fleet. Upload classical Islamic books and documents, extract text (PDF text layer, iOCR vision, AI extractor), translate in parallel, and let the document-formatting Agent prepare publishable DOCX and PDF editions." />
+
+    <!-- Type system: Marcellus for display, Source Serif 4 for body, Amiri for Arabic content, Inter for UI labels -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Paystack Payment Script (wallet top-up feature) -->
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script type="module" crossorigin src="/assets/index-DtoGeVOs.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-D7buKzGm.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-kit-D_5bgrLI.js">
+    <link rel="modulepreload" crossorigin href="/assets/pdf-extract-BuPtkSbd.js">
+    <link rel="modulepreload" crossorigin href="/assets/office-export-OQuv_a08.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BviOquUR.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
